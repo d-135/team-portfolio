@@ -12,6 +12,12 @@ import DeveloperCard from '../components/DeveloperCard.vue'
         short-description="Настроил репозиторий, CI/CD и базовую архитектуру проекта."
         to="/dima"
       />
+      <DeveloperCard
+        name="Матюхина Светлана"
+        role="Team member"
+        short-description="Создала карточку с информацией о себе"
+        to="/sveta"/>
+
       <!-- Студенты добавляют свои карточки ниже -->
     </div>
   </main>
