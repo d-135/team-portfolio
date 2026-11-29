@@ -3,13 +3,13 @@
     <router-link to="/" class="back">← На главную</router-link>
 
     <header class="header">
-      <h1>Светлана Матюхина</h1>
+      <h3>Светлана Матюхина</h3>
       <p class="role">Team member / Frontend Developer</p>
     </header>
 
     <section class="block">
       <h2>Моя роль в данном проекте</h2>
-      <p>Отвечаю за создание карточки с информацией о себе</p>
+      <p>Отвечаю дизайн сайта и создание карточки с информацией о себе</p>
     </section>
 
     <section class="block">
@@ -19,7 +19,7 @@
         Я диджитал художник - у меня есть свой телеграм канал и другие странички в разных соцсетях. 
         Я подрабатываю тем, что продаю свои рисунки другим людям.
         Также я очень люблю читать книги, шить одежду и играть в компик.
-        Я больше люблю инди-игры, мои любимые: Stardew Walley и Project Zomboid. А вот крупныеи AAA проекты я терпеть не могу.
+        Я больше люблю инди-игры, мои любимые: Stardew Valley и Project Zomboid. А вот крупныеи AAA проекты я терпеть не могу.
         </p>
       </ul>
     </section>
@@ -36,11 +36,14 @@
         <li>Оказание первой помощи</li>
         <br>
         <p>Мои работы:</p>
-        <img src="./images/1.jpg" alt="Фото" style="max-width: 500px; width: 100%; height: auto;">
-        <img src="./images/2.jpg" alt="Фото" style="max-width: 500px; width: 100%; height: auto;">
-        <img src="./images/3.jpg" alt="Фото" style="max-width: 500px; width: 100%; height: auto;">
-      </ul>
-    </section>
+        </ul>
+        <div class="gallery">
+          <img src="./images/1.jpg"/>
+          <img src="./images/2.jpeg"/>
+          <img src="./images/3.jpeg"/>
+        </div>
+      </section>
+
 
     <section class="block">
       <h2>Моя любимая музыка</h2>
@@ -69,42 +72,4 @@
   </div>
 </template>
 
-<style scoped>
-.profile {
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 0 20px;
-}
-.back {
-  display: inline-block;
-  margin-bottom: 24px;
-  color: #2563eb;
-  text-decoration: none;
-  font-weight: 500;
-}
-.header {
-  background: #ffffff;
-  padding: 24px;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  margin-bottom: 20px;
-}
-.role {
-  color: #64748b;
-  margin-top: 4px;
-}
-.block {
-  background: #ffffff;
-  padding: 24px;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  margin-bottom: 16px;
-}
-.block h2 {
-  font-size: 18px;
-  margin-bottom: 12px;
-}
-.block ul {
-  padding-left: 20px;
-}
-</style>
+
