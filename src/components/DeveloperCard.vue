@@ -54,7 +54,7 @@ const initials = computed(() =>
   margin-bottom: 16px;
 }
 .placeholder {
-  background: #2563eb;
+  background: #2e8b57;
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -78,7 +78,7 @@ const initials = computed(() =>
   margin-bottom: 16px;
 }
 .more {
-  color: #2563eb;
+  color: #2e8b57;
   font-weight: 600;
   font-size: 14px;
 }

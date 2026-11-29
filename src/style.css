@@ -5,8 +5,82 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, sans-serif;
-  background-color: #f8fafc;
-  color: #0f172a;
+  font-family:'Comfortaa', cursive, sans-serif;
+  background-color: #cfeed9;
+  color: #2e8b57;
   line-height: 1.5;
+}
+
+.profile {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.back {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #2e8b57;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.role {
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.header, .block {
+  background: #f9fdfa; 
+  border: 1px solid #86b694; 
+  padding: 24px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+}
+
+.block h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.block ul {
+  padding-left: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.gallery {
+  display: flex; 
+  flex-wrap: wrap;  
+  gap: 16px;     
+  margin-top: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 290px; 
+  height: 290px; 
+  object-fit: cover; 
+  border-radius: 12px;
+  border: 2px solid #c8e6d0; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+  transition: transform 0.2s ease;
 }
